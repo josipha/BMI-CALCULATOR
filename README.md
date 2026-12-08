@@ -305,9 +305,10 @@ export default App;
 
 
 ## OUTPUT
-![alt text](bmi1.png)
-![alt text](bmi2.png) 
 
+<img width="1917" height="1197" alt="bmi1" src="https://github.com/user-attachments/assets/b63bf410-404e-4a95-beff-26ca4121d811" />
+
+<img width="1916" height="945" alt="bmi2" src="https://github.com/user-attachments/assets/88e2daac-48ea-4504-82d0-d082ba03530e" />
 
 
 ## RESULT
